@@ -1,32 +1,10 @@
-# OpenBekenIOT Web App
+# OBK Web App (for OBK devices) and Support Devices List
+See deployed page at https://openbekeniot.github.io/webapp/devicesList.html
 
-This repo publishes a simple javascript webb app to
+## Device database licence
 
-https://openbekeniot.github.io/webapp/
+The supported devices database in [`devices.json`](devices.json) is made available under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), as explained in [LICENSE-DATA.md](LICENSE-DATA.md).
 
-The code is in the gh-pages branch!
+**This applies only to the device database**, not to the web application's source code, firmware or third-party content linked from device records (such as photos and teardown articles).
 
-
-The web app is initiated by a very simple webpage on the device at http://(IP)/app
-
-The address the device redirects to defaults to this repo, but there is a configuration on the dveice, so you can host locally on your LAN for more security, or even from the device itself (via the device filesystem if present).
-
-The app root page loads startup.js, which then loads VueJS and a SFC myComponent.vue, which is the guts of the web app.  Each page of the app is a separate SFC vuejs control.
-
-Features include OTA, device filesystem management, device configuration, logging, etc.
-
-# How to develop the OBK Web App?
-
-For developing web app, you might want to run it locally and not from github
-
-1. Get Visual Studio Code
-2. Get our repository - checkout gh-pages branch
-3. Open Folder in Visual Studio Code - our repository
-4. Right click on code and "Open with live server"
-5. On OBK device (or OBK simulator), change Web App URL to your device IP + port from Visual Studio Code - for example: http://192.168.0.118:5500/
-6. Then your OBK device will access your local web app server instead of the one from github. Then you can easily develop and test code changes quickly.
-
-
-# How to host Web App with Docker?
-
-See guide: [Hosting OpenBeken Webapp Locally with Docker on Various Operating Systems](https://www.elektroda.com/rtvforum/topic4022819.html)
+Reuse of licensed database material requires appropriate attribution to the OpenBeken contributors, a reference to CC BY 4.0, and identification of any changes. Include a link to the [original database](https://github.com/OpenBekenIOT/webapp/blob/main/devices.json) where reasonably practicable. Links to the original device discussions or teardown threads are also appreciated.
